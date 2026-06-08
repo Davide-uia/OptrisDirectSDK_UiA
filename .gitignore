@@ -1,0 +1,6 @@
+optrisCamera_control_original.py
+logs/
+.venv
+.idea
+__pycache__/
+open_cmd.bat
